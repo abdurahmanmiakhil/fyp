@@ -52,7 +52,7 @@ const FLDashboard = () => {
         try {
             // Public endpoint or authenticated
             const token = localStorage.getItem('token');
-            const response = await axios.get(`${API_BASE}/admin/hospitals`, { // Assuming public or user access
+            const response = await axios.get(`${API_BASE}/api/admin/hospitals`, { // Assuming public or user access
                 headers: { 'Authorization': `Bearer ${token}` }
             });
             setHospitals(response.data);
